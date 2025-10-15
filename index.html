@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibonacci Sequence Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fibonacci Sequence Visualizer</h1>
+            <p>Watch the beautiful mathematical pattern unfold</p>
+        </header>
+        
+        <div class="controls">
+            <button id="startBtn">Start Visualization</button>
+            <button id="resetBtn">Reset</button>
+            <input type="range" id="speedSlider" min="100" max="2000" value="800" step="100">
+            <label for="speedSlider">Speed (ms)</label>
+        </div>
+        
+        <div class="visualization-container">
+            <div id="numberDisplay" class="number-display">
+                <h2>Current Number: <span id="currentNumber">0</span></h2>
+                <p>Sequence: <span id="sequence">0</span></p>
+            </div>
+            
+            <div id="barChart" class="bar-chart"></div>
+            
+            <div id="spiral" class="spiral-container">
+                <svg id="spiralSvg" width="400" height="400" viewBox="0 0 400 400">
+                </svg>
+            </div>
+        </div>
+    </div>
+    
+    <script src="fibonacci.js"></script>
+</body>
+</html>
